@@ -28,7 +28,7 @@ const envSchema = {
     },
     BRAND_NAME: {
       type: "string",
-      default: "Brush & Beyond"
+      default: "Sri color corporation"
     },
     SUPPORT_PHONE: {
       type: "string",
@@ -36,7 +36,7 @@ const envSchema = {
     },
     SUPPORT_EMAIL: {
       type: "string",
-      default: "k21ishore@gmail.com"
+      default: "info@sricolorscorporation.in"
     },
     SERVICE_REGIONS: {
       type: "string",

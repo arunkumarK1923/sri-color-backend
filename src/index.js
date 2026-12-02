@@ -39,7 +39,7 @@ async function buildApp() {
   await app.register(fastifySwagger, {
     openapi: {
       info: {
-        title: "Sri Color Corp (Brush & Beyond) API",
+        title: "Sri color corporation API",
         description: "Specialized Painting & Surface Finishing Services API",
         version: "1.0.0"
       },
